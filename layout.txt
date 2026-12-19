@@ -1,5 +1,5 @@
 # Configurazione generale e controllo visuale
-photo: bg.png
+photo: image.jpg
 handle: JEK
 footer: jekwaves
 
