@@ -1,0 +1,35 @@
+# Configurazione generale e controllo visuale
+photo: bg.png
+handle: JEK
+footer: jekwaves
+
+# Controllo maniacale di layout, vetro e transizioni
+blur_max: 12px
+glass_blur: 15px
+section_top: clamp(5.5rem, 16vh, 7.5rem)
+slide_duration: 0.6s
+pager: true
+
+# Apertura (quando esce un brano puoi mettere il titolo qui e "is out now." in bold)
+hero.italic: Songs as stories
+hero.bold: no fixed formula.
+hero.meta: Trying to figure out
+hero.sub: how to put <strong>notes</strong> together
+
+[section: Links]
+align: auto
+spacer: true
+link: instagram | https://www.instagram.com/jekwaves
+link: youtube | https://www.youtube.com/@jekwaves
+link: soundcloud | https://soundcloud.com/jekwaves
+link: tiktok | https://www.tiktok.com/@jekwaves
+link: x (twitter) | https://x.com/jekwaves
+
+[section: Bio]
+align: auto
+spacer: true
+footer: true
+text:
+  JEK (@jekwaves) — ogni canzone segue una storia diversa, cambiando stile senza perdere identità.
+
+  Tra indie, rock e appunti in movimento.
